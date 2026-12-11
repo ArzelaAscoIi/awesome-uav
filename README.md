@@ -36,6 +36,7 @@ This list was created during my project [Project Duck](https://project-duck.com/
 
 ### Protocols and tools 
 * [MAVLink](https://en.wikipedia.org/wiki/MAVLink) - MAVLink or Micro Air Vehicle Link is a protocol for communicating with small unmanned vehicle. It is designed as a header-only message marshaling library. 
+* [MAVLink Protocol Explained](https://indeema.com/blog/mavlink-protocol) - Hands-on guide to MAVLink in a drone product, from system and component IDs to routing messages through a companion computer and signing.
 * [ROS](https://www.ros.org/) -  a set of software libraries and tools that help you build robot applications. From drivers to state-of-the-art algorithms, and with powerful developer tools, ROS has what you need for your next robotics project. And it's all open source.
 * [OpenTX](https://www.open-tx.org/) - open source firmware for RC radio transmitters
 * [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) - an open source Radio Link for Radio Control applications
